@@ -13,7 +13,7 @@
 ## 📺 Demo Video
 
 <div align="center">
-  <a href="https://www.youtube.com/watch?v=XYssCK5NHHk">
+  <a href="https://youtu.be/YC8rFt_jsAk">
     <img src="https://img.youtube.com/vi/XYssCK5NHHk/maxresdefault.jpg" width="600" alt="EtherVault Demo"/>
   </a>
 </div>
