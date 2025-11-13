@@ -1,7 +1,15 @@
+/**
+ * Contract Configuration
+ * Contains the deployed contract address and ABI for the Staking contract
+ */
+
+// Staking contract address on Sepolia testnet
 export const contractAddress = "0xd01c85418F6Bf3b945ea1668E4Dfd4D4361Ab58D";
 
+// Token symbol for rewards
 export const tokenName = "VGB";
 
+// Staking contract ABI (Application Binary Interface)
 export const contractABI = [
   {
     "inputs": [

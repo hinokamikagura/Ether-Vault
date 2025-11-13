@@ -1,3 +1,7 @@
+/**
+ * Contract Addresses Configuration
+ * Contains addresses for all deployed contracts on Sepolia testnet
+ */
 export const CONTRACT_ADDRESSES = {
   STAKING: '0xd01c85418F6Bf3b945ea1668E4Dfd4D4361Ab58D',
   TOKEN: '0xA685c85311B78C9319c397252d6CCDcd58EdcB59'
